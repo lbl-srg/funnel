@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v2.1.2 (2026-12-03)
+
+### Fix
+
+- Build the tube with exact comparisons and include its edge
+
 ## v2.1.1 (2026-10-07)
 
 ### Fix
