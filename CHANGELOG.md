@@ -4,7 +4,7 @@
 
 ### Fix
 
-- Build the tube with exact comparisons and include its edge
+- Build the tube with exact comparisons and include its edge (#111)
 
 ## v2.1.1 (2026-10-07)
 
